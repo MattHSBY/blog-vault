@@ -12,14 +12,14 @@ If you're not buying an option listed in this note, please check with an AI agen
 - I'm looking to buy <Product Link/Name here>, can I use it with a PC that has: MSI x370 gaming plus (ms-7a33), Ryzen 9 5900X, RTX 4070Ti Super? Is it compatible at all, and if it is, will there be a bottleneck?
 
 
-## DDR4 RAM
+## DDR4 RAM (#1 looking for)
 I need some more memory in my computer, I currently still only have the same 16GB DDR4 RAM sticks from the original build in 2017. RAM is a little more expensive right now because AI creates a lot of demand for it, but I would like them to be... good, so some good picks are:
     1. [option1 (probably best value)](https://www.amazon.co.uk/G-SKILL-Ripjaws-PC4-28800-288-Pin-F4-3600C18D-32GVK/dp/B081374T3G?source=ps-sl-shoppingads-lpcontext) - Apparently, the "CL16" version of these can be priced varingly? CL is referring to a specific speed which you don't need to know about, but basically smaller numbers are better, not a lot better, but technically better, normally, the CL16 version is like £400-£500, but if you happen to see one going for ~£150, then that is very lucky (I'm talking about buying new here, not resale on fb or ebay).
     2. [option2 (basically best regardless of price)](https://www.amazon.co.uk/G-SKILL-Trident-3600MHz-PC4-28800-16-19-19-39/dp/B07WTS8T2W/ref=sr_1_1?sr=8-1)
     3. [option3 (64gb option)](https://www.amazon.co.uk/G-SKILL-TridentZ-3600Mhz-PC4-28800-Channel/dp/B087T7DWSN/ref=sr_1_1?sr=8-1)
 
 ## SSD storage drive(s)
-### NVMe (Looking for this mostly because it's much faster)
+### NVMe (Looking for this mostly because it's much faster) (#2 looking for)
 NVMe is basically a storage drive that you get limited slots for on a motherboard (I have 1 on my current motherboard) but is *significantly* faster than SATA SSD drives. I'd like to use one of these as my main drive and keep my current SSDs as storage drives for large videos and super big applications and stuff, so the drive has to be at least 1TB, but above that would be even better. Here are some options:
     1. [option1 (Best overall value for money)](https://www.amazon.co.uk/WD_BLACK-DASHBOARD-Laptops-handheld-devices/dp/B0DN6ZQ3PD)
     2. [option2 (Best value but for 1tb (substantially cheaper))](https://www.amazon.co.uk/WD_BLACK-DASHBOARD-Laptops-handheld-devices/dp/B0DN7CYYSD)
@@ -32,13 +32,13 @@ My motherboard is pretty old, the PCIe slots are gen3 as far as I'm aware, and a
 Upon some research, I don't think that upgrading would be worth it until I would actually plan on spending like thousands on new parts, I think it would only be worth it if I wanted an AM5 board so that I could have DDR5 RAM and a ryzen 7000/9000 CPU, but DDR5 is unbelievably expensive now, so maybe when I'm a millionaire.
 
 
-## Headphones
+## ~~Headphones~~
 ~~Sennheiser HDB 630 look really good, I'm very interested in wireless headphones but also more interested in audio quality, I have not seen many headphones that present as "audiophile" headphones but are not wired, and it seems like these have ANC, wireless and present really really crisp audio, they're also closed-back (I guess this is to be expected with ANC) which I like a lot. These are really the only ones I want at the moment.~~
 
 ~~[Sennheiser HDB 630](https://uk.sennheiser-hearing.com/products/hdb-630?variant=59918984774016)~~
 
 
-## Mouse
+## ~~Mouse~~
 ~~Logitech x3 superstrike - this came out recently and it's basically a better version of the mouse I'm already comfortable with, but it came out at like £180 ish, this is one where I would look all over facebook marketplace or ebay, because since it's so new, pretty much all the resellers will be selling at basically new-level quality. **Make sure it is the x3 not x2, x2 is an older one, x3 is the one that came out in oct 2026.**~~
 
 
@@ -53,8 +53,8 @@ I'd like at least 1000mbps read from the stick itself though, and it needs to ha
 -  
 ## Art Supplies
 
-### Acrylic markers
-[Ohuhu](https://uk.ohuhu.com/collections/acrylic-paint-markers/products/ohuhu-acrylic-paint-markers-cotton-core-120-colors-akaka) (or any of the other ohuhu acrylic marker packs)
+### ~~Acrylic markers~~
+~~Ohuhu](https://uk.ohuhu.com/collections/acrylic-paint-markers/products/ohuhu-acrylic-paint-markers-cotton-core-120-colors-akaka) (or any of the other ohuhu acrylic marker packs)~~
 
 
 
