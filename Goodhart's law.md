@@ -1,0 +1,35 @@
+# Goodhart's law and the parable of the broken window
+
+## Goodhart's law
+
+Goodhart's law states that "When a measure becomes a target, it ceases to be a good measure".
+This idea was described in a 1975 UK monetary policy paper by a British economist named Charles Goodhart. 
+
+### What does it mean?
+Essentially, as soon as you start rewarding the prospect of achieving a particular measurement, people will optimise for the measurement, rather than the thing the measurement was supposed to represent.
+### Examples
+#### Education
+A school generally wants to improve the quality of education, a good way to measure this would be via exam results, if students are receiving a good education, then the knowledge that they are being given can and should be testable in a formal setting like an exam, that's a good measurement. The problem is that because now, "good exam results" have become a *target* in that, a school is performing well when students' exam results are good. So then teachers focus on getting students through exams, lessons become centred around memorising likely exam questions, or lessons become centred around covering the exact subject material that is in the curriculum in order to maximise the chances of high test scores. Students become better at passing tests, but not necessarily better at understanding the subject, or actually receiving a good education at all.
+
+#### Office activity
+Perhaps an office-related business notices that some portion of employees are slacking off, maybe scrolling tiktok on their phones when they are supposed to be working. The business wants to cut down on lazyness, so since in the office, employees work at computers, maybe we can measure lazyness by recording the amount of time that a mouse cursor stays active on a computer, this measurement makes sense intuitively, because when an employee is actually working, they are moving their mouse and doing stuff on the computer. This has now become the *target* for the business' lazyness "quota", as in, now that we are measuring lazyness by how much a computer mouse stays idle, an employee could simply install some macro that automatically moves their mouse all the time. The business now fits a not-lazy description by their own measurement, but when you actually look at how lazy the business is as a whole, it probably hasn't changed at all.
+
+## The parable of the broken window
+
+The parable of the broken window was introduced by French economist Frederic Bastiat in his 1850 essay "That Which Is Seen, and That Which Is Not Seen" ("Ce qu'on voit et ce qu'on ne voit pas"). I won't write the whole parable here, but here's the gist of it:
+
+A shopkeeper's son accidentally breaks a glass pane. The witnesses say "Darn, that is unfortunate, however, 'Everybody must live, and what would become of the glaziers if panes of glass were never broken?'" - basically meaning, well yeah, it sucks that that happened to you, but imagine if glass panes were never broken, then glaziers (glass-making people) would be out of a job.
+Now imagine that it costs £50 to repair the damage, you might say that that accident brought £50 to the glazier's trade, or that it encourages that trade to the amount of £50. Makes sense. The glazier fixes the glass, and thanks the careless shopkeeper's son in his head for the business. But if you think about it, doesn't that mean that it is good to break windows that causes money to circulate? Within the very narrow frame of reference that is what has been mentioned, this is true, but when you look at the bigger picture, absolutely not. It hasn't been mentioned that the shopkeeper spending £50 on the repair prevents him from spending that £50 on something else. If he had no window to repair, maybe he would have bought some books from his local book shop, or bought groceries, or bought alcohol at the local pub.
+
+The accident prevented him from potentially spending that money on something else.
+
+## The link
+
+I watched a segment from a video basically complaining that GDP was not a good measurement for how good a country is doing, kind of fallaciously applying Goodhart's law in that, if a country sees GDP as a target, then it no longer is a good measurement for how well a country is doing, because we can optimise for GDP in bad ways, like for instance, breaking a window in a man's shop. Technically you have increased the economic activity in that area by breaking the window, because the man now needs to repair it, however, you miss the fact that that money could be better spent in some different funnel, or the fact that that replacement window could have served someone else in need of a window better, therefore doing something more beneficial to society. 
+
+Nobody would make the argument that it is good that somebody spends money in a hospital (obviously in a system without public healthcare) because it increases GDP, because the downstream effects of someone being sick and spending money at a hospital are probably going to be a whole load of other effects related to that person's economic output.
+
+So then, what about the case for the billionaire who hoardes his money and would not be utilising his potential economic output? Would it be then good to "break his window" (or otherwise, encouraging him to increase his economic activity)? Well generally a billionaire (or even just "wealthy individual") would not just have a stockpile of money, it would be invested into the stockmarket, the reason for that is because one of the reasons we would generally want a healthy inflation in a society is literally to deter this kind of behaviour, because by money becoming less valuable, it encourages money to be utilised in some way, meaning different people/companies/entities have some access to that money, it's not just stuffed under the billionaires mattress. 
+But then technically yes, it is good to "break his window", and technically that is exactly what inflation is doing, encouraging him to increase his economic activity by making the value of his money diminish over time, meaning it makes more sense to continue to produce economic output, in the same way that it makes more sense for the shopkeeper to repair his window than leave it broken.
+
+In terms of getting an overall snapshot of how the economy is doing, it still makes sense to look at GDP, if you want to look at other things, sure, do that, but GDP is still a good measurement of an economy mainly because it's not a "target". It's not a target because we recognise that it's not the only thing that we care about as a nation, as in, nobody is trying to optimise for GDP at the expense of what they can actually see as doing things that are bad for the economy or even bad for the nation in general (breaking windows) in the way that schools optimise for test scores at the expense of actual good education, because guess what? Doing those things for the nation diminishes the quality of that nation, which people don't actually want, they want to make money, they want success, they want a good society.
