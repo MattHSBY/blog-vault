@@ -50,7 +50,20 @@ It needs to be at least 1TB capacity - although 2TB drives do exist, and the spe
 I'd like at least 1000mbps read from the stick itself though, and it needs to have USB-A, I'm not averse to it also having a USB-C connector, but it **needs** a USB-A connector. Here are some good options:
 - Kingston DataTraveler Max Type-A
 - Silicon Power MS70 or Silicon Power DS72
--  
+
+## Steam Deck
+I would quite like a steam deck, they're very expensive, and often out of stock, which is probably why it will be quite a while before I get one, but yeah. I'm definitely leaning towards the 1TB OLED one, not the 512GB one.
+## Raspberry pi
+I'd quite like to build a [cyberdeck](https://en.wikipedia.org/wiki/Cyberdeck). So I'd like a good raspberry pi OR just PC core part in general, so for instance:
+- [MeLE Quieter 4C Fanless Mini PC N100](https://www.amazon.co.uk/MeLE-Quieter-4C-Alder-Lake-Full-Functioned/dp/B0CP3YL6J7)
+- [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) (>= 8GB RAM, not the 1GB ones they sell lol.)
+- Still thinking about what I want from this project, so not completely sure.
+
+## VPS 
+I'd like to get a VPS service going, there are a lot of things I could use it for, like hosting game servers, creating online multiplayer web-games (sort of like jackbox, one of my colleagues recently did this and created a quiz game that we often play before lunchtime), a VPN of my own using wireguard for example, or even self-host services like Ollama or something.
+- https://www.ovhcloud.com/en-gb/vps/
+
+
 ## Art Supplies
 
 ### ~~Acrylic markers~~

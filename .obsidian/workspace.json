@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b5ecfcc076fc6373",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Films/Film Watchlist.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Film Watchlist"
-            }
-          },
-          {
             "id": "fd1f51746e093c4f",
             "type": "leaf",
             "state": {
@@ -35,8 +21,7 @@
               "title": "Wishlist"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -208,10 +193,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "040c8dc6ea8fa8ad",
+  "active": "fd1f51746e093c4f",
   "lastOpenFiles": [
-    "Wishlist.md",
     "Films/Film Watchlist.md",
+    "Wishlist.md",
     "Films",
     "hello-world.md",
     "example-category/obsidian-github-pages.md"
