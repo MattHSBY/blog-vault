@@ -40,8 +40,6 @@ Upon some research, I don't think that upgrading would be worth it until I would
 
 ## ~~Mouse~~
 ~~Logitech x3 superstrike - this came out recently and it's basically a better version of the mouse I'm already comfortable with, but it came out at like £180 ish, this is one where I would look all over facebook marketplace or ebay, because since it's so new, pretty much all the resellers will be selling at basically new-level quality. **Make sure it is the x3 not x2, x2 is an older one, x3 is the one that came out in oct 2026.**~~
-
-
 ## High-end USB flashdrive
 I had an idea the other day for a powerful portable computer with everything I could possibly need pre-installed, that fit in your pocket. Theoretically, you could take any USB stick, install a bootable OS (a linux distro) onto it, and use it as a main drive. You could then take this USB stick *anywhere*, and any PC that you can access the bios from (99%), you can just put the USB in, enter bios and launch from the USB, giving you a full saved desktop experience literally wherever you go. In reality, it's not *that* useful, I mean, you could just have a laptop, but it's a fun idea, and I'd kind of like to try it, which is why I want a powerful USB-stick.
 
