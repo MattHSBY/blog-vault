@@ -58,7 +58,8 @@ I'd quite like to build a [cyberdeck](https://en.wikipedia.org/wiki/Cyberdeck). 
 - [MeLE Quieter 4C Fanless Mini PC N100](https://www.amazon.co.uk/MeLE-Quieter-4C-Alder-Lake-Full-Functioned/dp/B0CP3YL6J7)
 - [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) (>= 8GB RAM, not the 1GB ones they sell lol.)
 - Still thinking about what I want from this project, so not completely sure.
-
+## Flipper One
+https://www.kickstarter.com/projects/flipper-devices/flipper-one/pledge/new?clicked_reward=false
 ## VPS 
 I'd like to get a VPS service going, there are a lot of things I could use it for, like hosting game servers, creating online multiplayer web-games (sort of like jackbox, one of my colleagues recently did this and created a quiz game that we often play before lunchtime), a VPN of my own using wireguard for example, or even self-host services like Ollama or something.
 - https://www.ovhcloud.com/en-gb/vps/
